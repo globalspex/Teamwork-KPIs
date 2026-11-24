@@ -102,5 +102,13 @@
   "waiting": 15,
   "waiting_stale": 1,
   "on_hold": 11
+ },
+ {
+  "date": "2026-11-23",
+  "aging": 15,
+  "open": 35,
+  "waiting": 19,
+  "waiting_stale": 2,
+  "on_hold": 8
  }
 ]
