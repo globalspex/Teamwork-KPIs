@@ -1,9 +1,8 @@
 {
-  "generated_at": "2026-11-30T21:43:50.974883-06:00",
+  "generated_at": "2026-12-07T20:54:28.778755-06:00",
   "timezone": "America/Chicago",
   "christina": {
     "weeks": [
-      "12/8",
       "12/15",
       "12/22",
       "12/29",
@@ -54,10 +53,10 @@
       "11/9",
       "11/16",
       "11/23",
-      "11/30"
+      "11/30",
+      "12/7"
     ],
     "week_start_dates": [
-      "2025-12-08",
       "2025-12-15",
       "2025-12-22",
       "2025-12-29",
@@ -108,10 +107,10 @@
       "2026-11-09",
       "2026-11-16",
       "2026-11-23",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-07"
     ],
     "leads": [
-      3,
       1,
       0,
       1,
@@ -161,11 +160,11 @@
       0,
       2,
       2,
+      0,
       0,
       0
     ],
     "proposals": [
-      3,
       2,
       0,
       0,
@@ -207,6 +206,7 @@
       1,
       0,
       2,
+      0,
       0,
       0,
       0,
@@ -235,7 +235,6 @@
       0,
       0,
       0,
-      0,
       1,
       0,
       0,
@@ -268,6 +267,7 @@
       0,
       1,
       1,
+      0,
       0,
       0,
       0
@@ -276,13 +276,13 @@
       "leads": {
         "this_week": 0,
         "last_week": 0,
-        "last_12_months": 31,
+        "last_12_months": 28,
         "avg_per_week_last_12_weeks": 0.7
       },
       "proposals": {
         "this_week": 0,
         "last_week": 0,
-        "last_12_months": 27,
+        "last_12_months": 24,
         "avg_per_week_last_12_weeks": 0.2
       },
       "converted": {
@@ -293,7 +293,6 @@
       }
     },
     "months": [
-      "Dec '25",
       "Jan '26",
       "Feb '26",
       "Mar '26",
@@ -304,11 +303,11 @@
       "Aug '26",
       "Sep '26",
       "Oct '26",
-      "Nov '26"
+      "Nov '26",
+      "Dec '26"
     ],
     "monthly": {
       "leads": [
-        6,
         4,
         4,
         2,
@@ -319,10 +318,10 @@
         0,
         3,
         2,
-        4
+        4,
+        0
       ],
       "proposals": [
-        5,
         3,
         2,
         2,
@@ -332,11 +331,11 @@
         3,
         0,
         3,
+        0,
         0,
         0
       ],
       "converted": [
-        2,
         1,
         1,
         0,
@@ -347,24 +346,25 @@
         3,
         1,
         1,
-        2
+        2,
+        0
       ]
     },
     "monthly_summary": {
       "leads": {
-        "this_month": 4,
-        "last_month": 2,
-        "last_12_months": 32
+        "this_month": 0,
+        "last_month": 4,
+        "last_12_months": 26
       },
       "proposals": {
         "this_month": 0,
         "last_month": 0,
-        "last_12_months": 27
+        "last_12_months": 22
       },
       "converted": {
-        "this_month": 2,
-        "last_month": 1,
-        "last_12_months": 20
+        "this_month": 0,
+        "last_month": 2,
+        "last_12_months": 18
       }
     }
   },
