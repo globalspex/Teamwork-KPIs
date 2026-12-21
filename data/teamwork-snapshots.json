@@ -151,5 +151,14 @@
   "milestones_open": 27,
   "milestones_late": 4,
   "milestones_late_pct": 14.8
+ },
+ {
+  "date": "2026-12-21",
+  "open": 5795,
+  "overdue": 1023,
+  "overdue_pct": 17.7,
+  "milestones_open": 23,
+  "milestones_late": 9,
+  "milestones_late_pct": 39.1
  }
 ]

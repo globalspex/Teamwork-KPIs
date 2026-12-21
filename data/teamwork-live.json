@@ -1,50 +1,38 @@
 {
-  "generated_at": "2026-12-07T20:51:00.287226-06:00",
+  "generated_at": "2026-12-21T15:32:04.884773-06:00",
   "timezone": "America/Chicago",
   "company": {
-    "total_open_tasks": 5325,
-    "overdue_tasks": 714,
-    "due_today": 91,
-    "due_this_week": 434,
-    "week_ends": "2026-12-11",
-    "completed_today": 1151,
-    "milestones_open": 27,
-    "milestones_late": 4,
-    "milestones_late_pct": 14.8
+    "total_open_tasks": 5795,
+    "overdue_tasks": 1023,
+    "due_today": 100,
+    "due_this_week": 316,
+    "week_ends": "2026-12-25",
+    "completed_today": 1273,
+    "milestones_open": 23,
+    "milestones_late": 9,
+    "milestones_late_pct": 39.1
   },
   "people": {
     "christina": {
       "name": "Christina Hawkins",
-      "total_open_tasks": 1533,
-      "overdue_tasks": 304,
-      "due_today": 17,
-      "due_this_week": 46,
+      "total_open_tasks": 1446,
+      "overdue_tasks": 323,
+      "due_today": 13,
+      "due_this_week": 38,
       "total_incomplete_milestones": 1,
       "late_milestones": 0,
       "active_projects_owned": 6,
-      "project_tasks_total": 2189,
-      "project_tasks_late": 209,
+      "project_tasks_total": 2595,
+      "project_tasks_late": 241,
       "utilization": {
         "capacity_hours": 40,
         "last_week": {
-          "week": "11/30",
-          "range": "11/30\u201312/6",
-          "hours": 28.45,
-          "pct": 71.1
+          "week": "12/14",
+          "range": "12/14\u201312/20",
+          "hours": 18.1,
+          "pct": 45.2
         },
         "weeks": [
-          {
-            "week": "10/26",
-            "range": "10/26\u201311/1",
-            "hours": 36.22,
-            "pct": 90.5
-          },
-          {
-            "week": "11/2",
-            "range": "11/2\u201311/8",
-            "hours": 13.07,
-            "pct": 32.7
-          },
           {
             "week": "11/9",
             "range": "11/9\u201311/15",
@@ -66,44 +54,44 @@
           {
             "week": "11/30",
             "range": "11/30\u201312/6",
-            "hours": 28.45,
-            "pct": 71.1
+            "hours": 28.95,
+            "pct": 72.4
+          },
+          {
+            "week": "12/7",
+            "range": "12/7\u201312/13",
+            "hours": 32.43,
+            "pct": 81.1
+          },
+          {
+            "week": "12/14",
+            "range": "12/14\u201312/20",
+            "hours": 18.1,
+            "pct": 45.2
           }
         ]
       }
     },
     "javier": {
       "name": "Javier L\u00f3pez",
-      "total_open_tasks": 412,
-      "overdue_tasks": 105,
-      "due_today": 19,
-      "due_this_week": 78,
-      "total_incomplete_milestones": 15,
-      "late_milestones": 0,
+      "total_open_tasks": 439,
+      "overdue_tasks": 63,
+      "due_today": 20,
+      "due_this_week": 86,
+      "total_incomplete_milestones": 14,
+      "late_milestones": 5,
       "active_projects_owned": 17,
-      "project_tasks_total": 1807,
-      "project_tasks_late": 260,
+      "project_tasks_total": 1676,
+      "project_tasks_late": 434,
       "utilization": {
         "capacity_hours": 40,
         "last_week": {
-          "week": "11/30",
-          "range": "11/30\u201312/6",
-          "hours": 27.13,
-          "pct": 67.8
+          "week": "12/14",
+          "range": "12/14\u201312/20",
+          "hours": 42.43,
+          "pct": 106.1
         },
         "weeks": [
-          {
-            "week": "10/26",
-            "range": "10/26\u201311/1",
-            "hours": 33.52,
-            "pct": 83.8
-          },
-          {
-            "week": "11/2",
-            "range": "11/2\u201311/8",
-            "hours": 40.18,
-            "pct": 100.4
-          },
           {
             "week": "11/9",
             "range": "11/9\u201311/15",
@@ -127,42 +115,42 @@
             "range": "11/30\u201312/6",
             "hours": 27.13,
             "pct": 67.8
+          },
+          {
+            "week": "12/7",
+            "range": "12/7\u201312/13",
+            "hours": 41.72,
+            "pct": 104.3
+          },
+          {
+            "week": "12/14",
+            "range": "12/14\u201312/20",
+            "hours": 42.43,
+            "pct": 106.1
           }
         ]
       }
     },
     "jennifer": {
       "name": "Jennifer McNinch",
-      "total_open_tasks": 77,
-      "overdue_tasks": 10,
-      "due_today": 1,
-      "due_this_week": 3,
-      "total_incomplete_milestones": 12,
-      "late_milestones": 4,
+      "total_open_tasks": 37,
+      "overdue_tasks": 5,
+      "due_today": 3,
+      "due_this_week": 4,
+      "total_incomplete_milestones": 9,
+      "late_milestones": 5,
       "active_projects_owned": 3,
-      "project_tasks_total": 641,
-      "project_tasks_late": 71,
+      "project_tasks_total": 359,
+      "project_tasks_late": 126,
       "utilization": {
         "capacity_hours": 40,
         "last_week": {
-          "week": "11/30",
-          "range": "11/30\u201312/6",
-          "hours": 2.5,
-          "pct": 6.2
+          "week": "12/14",
+          "range": "12/14\u201312/20",
+          "hours": 12.5,
+          "pct": 31.2
         },
         "weeks": [
-          {
-            "week": "10/26",
-            "range": "10/26\u201311/1",
-            "hours": 3.65,
-            "pct": 9.1
-          },
-          {
-            "week": "11/2",
-            "range": "11/2\u201311/8",
-            "hours": 10.77,
-            "pct": 26.9
-          },
           {
             "week": "11/9",
             "range": "11/9\u201311/15",
@@ -186,42 +174,42 @@
             "range": "11/30\u201312/6",
             "hours": 2.5,
             "pct": 6.2
+          },
+          {
+            "week": "12/7",
+            "range": "12/7\u201312/13",
+            "hours": 0.5,
+            "pct": 1.2
+          },
+          {
+            "week": "12/14",
+            "range": "12/14\u201312/20",
+            "hours": 12.5,
+            "pct": 31.2
           }
         ]
       }
     },
     "rebecaq": {
       "name": "Rebeca Queiroz",
-      "total_open_tasks": 363,
-      "overdue_tasks": 74,
-      "due_today": 10,
-      "due_this_week": 53,
+      "total_open_tasks": 302,
+      "overdue_tasks": 186,
+      "due_today": 16,
+      "due_this_week": 33,
       "total_incomplete_milestones": 0,
       "late_milestones": 0,
       "active_projects_owned": 4,
-      "project_tasks_total": 149,
-      "project_tasks_late": 71,
+      "project_tasks_total": 154,
+      "project_tasks_late": 72,
       "utilization": {
         "capacity_hours": 40,
         "last_week": {
-          "week": "11/30",
-          "range": "11/30\u201312/6",
-          "hours": 8.45,
-          "pct": 21.1
+          "week": "12/14",
+          "range": "12/14\u201312/20",
+          "hours": 2.57,
+          "pct": 6.4
         },
         "weeks": [
-          {
-            "week": "10/26",
-            "range": "10/26\u201311/1",
-            "hours": 18.75,
-            "pct": 46.9
-          },
-          {
-            "week": "11/2",
-            "range": "11/2\u201311/8",
-            "hours": 20.93,
-            "pct": 52.3
-          },
           {
             "week": "11/9",
             "range": "11/9\u201311/15",
@@ -243,18 +231,30 @@
           {
             "week": "11/30",
             "range": "11/30\u201312/6",
-            "hours": 8.45,
-            "pct": 21.1
+            "hours": 31.17,
+            "pct": 77.9
+          },
+          {
+            "week": "12/7",
+            "range": "12/7\u201312/13",
+            "hours": 39.07,
+            "pct": 97.7
+          },
+          {
+            "week": "12/14",
+            "range": "12/14\u201312/20",
+            "hours": 2.57,
+            "pct": 6.4
           }
         ]
       }
     },
     "juliane": {
       "name": "Juliane Roitmann",
-      "total_open_tasks": 971,
-      "overdue_tasks": 102,
-      "due_today": 36,
-      "due_this_week": 197,
+      "total_open_tasks": 888,
+      "overdue_tasks": 311,
+      "due_today": 41,
+      "due_this_week": 85,
       "total_incomplete_milestones": 0,
       "late_milestones": 0,
       "active_projects_owned": 0,
@@ -263,24 +263,12 @@
       "utilization": {
         "capacity_hours": 40,
         "last_week": {
-          "week": "11/30",
-          "range": "11/30\u201312/6",
-          "hours": 44.85,
-          "pct": 112.1
+          "week": "12/14",
+          "range": "12/14\u201312/20",
+          "hours": 41.83,
+          "pct": 104.6
         },
         "weeks": [
-          {
-            "week": "10/26",
-            "range": "10/26\u201311/1",
-            "hours": 43.57,
-            "pct": 108.9
-          },
-          {
-            "week": "11/2",
-            "range": "11/2\u201311/8",
-            "hours": 44.85,
-            "pct": 112.1
-          },
           {
             "week": "11/9",
             "range": "11/9\u201311/15",
@@ -302,18 +290,30 @@
           {
             "week": "11/30",
             "range": "11/30\u201312/6",
-            "hours": 44.85,
-            "pct": 112.1
+            "hours": 47.67,
+            "pct": 119.2
+          },
+          {
+            "week": "12/7",
+            "range": "12/7\u201312/13",
+            "hours": 35.37,
+            "pct": 88.4
+          },
+          {
+            "week": "12/14",
+            "range": "12/14\u201312/20",
+            "hours": 41.83,
+            "pct": 104.6
           }
         ]
       }
     },
     "aura": {
       "name": "Aura Celorico",
-      "total_open_tasks": 448,
-      "overdue_tasks": 26,
-      "due_today": 5,
-      "due_this_week": 53,
+      "total_open_tasks": 521,
+      "overdue_tasks": 150,
+      "due_today": 1,
+      "due_this_week": 4,
       "total_incomplete_milestones": 0,
       "late_milestones": 0,
       "active_projects_owned": 0,
@@ -322,24 +322,12 @@
       "utilization": {
         "capacity_hours": 40,
         "last_week": {
-          "week": "11/30",
-          "range": "11/30\u201312/6",
-          "hours": 21.63,
-          "pct": 54.1
+          "week": "12/14",
+          "range": "12/14\u201312/20",
+          "hours": 3.77,
+          "pct": 9.4
         },
         "weeks": [
-          {
-            "week": "10/26",
-            "range": "10/26\u201311/1",
-            "hours": 17.83,
-            "pct": 44.6
-          },
-          {
-            "week": "11/2",
-            "range": "11/2\u201311/8",
-            "hours": 27.45,
-            "pct": 68.6
-          },
           {
             "week": "11/9",
             "range": "11/9\u201311/15",
@@ -363,42 +351,42 @@
             "range": "11/30\u201312/6",
             "hours": 21.63,
             "pct": 54.1
+          },
+          {
+            "week": "12/7",
+            "range": "12/7\u201312/13",
+            "hours": 8.65,
+            "pct": 21.6
+          },
+          {
+            "week": "12/14",
+            "range": "12/14\u201312/20",
+            "hours": 3.77,
+            "pct": 9.4
           }
         ]
       }
     },
     "andressa": {
       "name": "Andressa Alves",
-      "total_open_tasks": 322,
-      "overdue_tasks": 30,
-      "due_today": 24,
-      "due_this_week": 33,
+      "total_open_tasks": 250,
+      "overdue_tasks": 49,
+      "due_today": 1,
+      "due_this_week": 9,
       "total_incomplete_milestones": 0,
       "late_milestones": 0,
       "active_projects_owned": 3,
-      "project_tasks_total": 364,
-      "project_tasks_late": 66,
+      "project_tasks_total": 893,
+      "project_tasks_late": 139,
       "utilization": {
         "capacity_hours": 40,
         "last_week": {
-          "week": "11/30",
-          "range": "11/30\u201312/6",
-          "hours": 43.57,
-          "pct": 108.9
+          "week": "12/14",
+          "range": "12/14\u201312/20",
+          "hours": 44.9,
+          "pct": 112.2
         },
         "weeks": [
-          {
-            "week": "10/26",
-            "range": "10/26\u201311/1",
-            "hours": 45.52,
-            "pct": 113.8
-          },
-          {
-            "week": "11/2",
-            "range": "11/2\u201311/8",
-            "hours": 35.02,
-            "pct": 87.6
-          },
           {
             "week": "11/9",
             "range": "11/9\u201311/15",
@@ -422,14 +410,26 @@
             "range": "11/30\u201312/6",
             "hours": 43.57,
             "pct": 108.9
+          },
+          {
+            "week": "12/7",
+            "range": "12/7\u201312/13",
+            "hours": 42.87,
+            "pct": 107.2
+          },
+          {
+            "week": "12/14",
+            "range": "12/14\u201312/20",
+            "hours": 44.9,
+            "pct": 112.2
           }
         ]
       }
     },
     "luiza": {
       "name": "Lu\u00edza Bessa",
-      "total_open_tasks": 32,
-      "overdue_tasks": 12,
+      "total_open_tasks": 31,
+      "overdue_tasks": 13,
       "due_today": 0,
       "due_this_week": 0,
       "total_incomplete_milestones": 0,
@@ -440,24 +440,12 @@
       "utilization": {
         "capacity_hours": 40,
         "last_week": {
-          "week": "11/30",
-          "range": "11/30\u201312/6",
-          "hours": 20.58,
-          "pct": 51.4
+          "week": "12/14",
+          "range": "12/14\u201312/20",
+          "hours": 8.08,
+          "pct": 20.2
         },
         "weeks": [
-          {
-            "week": "10/26",
-            "range": "10/26\u201311/1",
-            "hours": 13.42,
-            "pct": 33.6
-          },
-          {
-            "week": "11/2",
-            "range": "11/2\u201311/8",
-            "hours": 20.38,
-            "pct": 50.9
-          },
           {
             "week": "11/9",
             "range": "11/9\u201311/15",
@@ -481,16 +469,28 @@
             "range": "11/30\u201312/6",
             "hours": 20.58,
             "pct": 51.4
+          },
+          {
+            "week": "12/7",
+            "range": "12/7\u201312/13",
+            "hours": 4.57,
+            "pct": 11.4
+          },
+          {
+            "week": "12/14",
+            "range": "12/14\u201312/20",
+            "hours": 8.08,
+            "pct": 20.2
           }
         ]
       }
     },
     "ana": {
       "name": "Ana Cristina Rabelo",
-      "total_open_tasks": 330,
-      "overdue_tasks": 41,
-      "due_today": 1,
-      "due_this_week": 31,
+      "total_open_tasks": 673,
+      "overdue_tasks": 66,
+      "due_today": 13,
+      "due_this_week": 17,
       "total_incomplete_milestones": 0,
       "late_milestones": 0,
       "active_projects_owned": 0,
@@ -499,24 +499,12 @@
       "utilization": {
         "capacity_hours": 40,
         "last_week": {
-          "week": "11/30",
-          "range": "11/30\u201312/6",
-          "hours": 7.22,
-          "pct": 18.1
+          "week": "12/14",
+          "range": "12/14\u201312/20",
+          "hours": 19.07,
+          "pct": 47.7
         },
         "weeks": [
-          {
-            "week": "10/26",
-            "range": "10/26\u201311/1",
-            "hours": 6.78,
-            "pct": 17.0
-          },
-          {
-            "week": "11/2",
-            "range": "11/2\u201311/8",
-            "hours": 11.7,
-            "pct": 29.2
-          },
           {
             "week": "11/9",
             "range": "11/9\u201311/15",
@@ -540,6 +528,18 @@
             "range": "11/30\u201312/6",
             "hours": 7.22,
             "pct": 18.1
+          },
+          {
+            "week": "12/7",
+            "range": "12/7\u201312/13",
+            "hours": 17.53,
+            "pct": 43.8
+          },
+          {
+            "week": "12/14",
+            "range": "12/14\u201312/20",
+            "hours": 19.07,
+            "pct": 47.7
           }
         ]
       }
@@ -699,6 +699,15 @@
       "milestones_open": 27,
       "milestones_late": 4,
       "milestones_late_pct": 14.8
+    },
+    {
+      "date": "2026-12-21",
+      "open": 5795,
+      "overdue": 1023,
+      "overdue_pct": 17.7,
+      "milestones_open": 23,
+      "milestones_late": 9,
+      "milestones_late_pct": 39.1
     }
   ]
 }
