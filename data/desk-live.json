@@ -1,73 +1,17 @@
 {
-  "generated_at": "2026-12-21T15:32:59.189590-06:00",
+  "generated_at": "2026-12-28T17:15:50.409093-06:00",
   "errors": [],
   "company": {
-    "open_tickets": 39,
-    "new_today": 17,
-    "waiting_on_customer": 22,
-    "waiting_no_update_2d": 5,
-    "on_hold": 12
+    "open_tickets": 69,
+    "new_today": 16,
+    "waiting_on_customer": 4,
+    "waiting_no_update_2d": 2,
+    "on_hold": 13
   },
   "andressa": {
-    "aging_tickets": 22
+    "aging_tickets": 14
   },
   "weeks": [
-    {
-      "tickets": 103,
-      "problem": {
-        "avg_first_response_hrs": 0.4,
-        "n": 3
-      },
-      "request": {
-        "avg_first_response_hrs": 4.2,
-        "n": 17
-      },
-      "followup_1day": {
-        "hit": 25,
-        "n": 29,
-        "pct": 86.2
-      },
-      "resolution_by_agent": {
-        "juliane": {
-          "on_time": 5,
-          "n": 13,
-          "pct_on_time": 38.5,
-          "avg_resolution_hrs": 20.9
-        },
-        "jennifer": {
-          "on_time": 0,
-          "n": 1,
-          "pct_on_time": 0.0,
-          "avg_resolution_hrs": 26.2
-        },
-        "rebecaq": {
-          "on_time": 1,
-          "n": 2,
-          "pct_on_time": 50.0,
-          "avg_resolution_hrs": 22.1
-        },
-        "christina": {
-          "on_time": 0,
-          "n": 1,
-          "pct_on_time": 0.0,
-          "avg_resolution_hrs": 43.0
-        },
-        "andressa": {
-          "on_time": 0,
-          "n": 1,
-          "pct_on_time": 0.0,
-          "avg_resolution_hrs": 28.2
-        },
-        "javier": {
-          "on_time": 0,
-          "n": 2,
-          "pct_on_time": 0.0,
-          "avg_resolution_hrs": 54.0
-        }
-      },
-      "week": "11/9",
-      "range": "11/9\u201311/15"
-    },
     {
       "tickets": 122,
       "problem": {
@@ -136,8 +80,8 @@
       },
       "followup_1day": {
         "hit": 17,
-        "n": 20,
-        "pct": 85.0
+        "n": 19,
+        "pct": 89.5
       },
       "resolution_by_agent": {
         "rebecaq": {
@@ -187,13 +131,13 @@
         "n": 4
       },
       "request": {
-        "avg_first_response_hrs": 2.2,
-        "n": 12
+        "avg_first_response_hrs": 12.3,
+        "n": 13
       },
       "followup_1day": {
         "hit": 23,
-        "n": 28,
-        "pct": 82.1
+        "n": 27,
+        "pct": 85.2
       },
       "resolution_by_agent": {
         "rebecaq": {
@@ -219,6 +163,12 @@
           "n": 5,
           "pct_on_time": 100.0,
           "avg_resolution_hrs": 2.9
+        },
+        "aura": {
+          "on_time": 0,
+          "n": 1,
+          "pct_on_time": 0.0,
+          "avg_resolution_hrs": 25.1
         }
       },
       "week": "11/30",
@@ -231,13 +181,13 @@
         "n": 7
       },
       "request": {
-        "avg_first_response_hrs": 1.3,
-        "n": 12
+        "avg_first_response_hrs": 5.5,
+        "n": 13
       },
       "followup_1day": {
         "hit": 38,
-        "n": 42,
-        "pct": 90.5
+        "n": 40,
+        "pct": 95.0
       },
       "resolution_by_agent": {
         "andressa": {
@@ -280,21 +230,21 @@
       },
       "followup_1day": {
         "hit": 33,
-        "n": 40,
-        "pct": 82.5
+        "n": 39,
+        "pct": 84.6
       },
       "resolution_by_agent": {
+        "juliane": {
+          "on_time": 1,
+          "n": 10,
+          "pct_on_time": 10.0,
+          "avg_resolution_hrs": 28.3
+        },
         "javier": {
           "on_time": 5,
           "n": 5,
           "pct_on_time": 100.0,
           "avg_resolution_hrs": 4.0
-        },
-        "juliane": {
-          "on_time": 1,
-          "n": 4,
-          "pct_on_time": 25.0,
-          "avg_resolution_hrs": 26.5
         },
         "christina": {
           "on_time": 1,
@@ -311,82 +261,92 @@
       },
       "week": "12/14",
       "range": "12/14\u201312/20"
+    },
+    {
+      "tickets": 95,
+      "problem": {
+        "avg_first_response_hrs": 0.5,
+        "n": 2
+      },
+      "request": {
+        "avg_first_response_hrs": 0.3,
+        "n": 6
+      },
+      "followup_1day": {
+        "hit": 11,
+        "n": 43,
+        "pct": 25.6
+      },
+      "resolution_by_agent": {
+        "andressa": {
+          "on_time": 1,
+          "n": 1,
+          "pct_on_time": 100.0,
+          "avg_resolution_hrs": 0.2
+        }
+      },
+      "week": "12/21",
+      "range": "12/21\u201312/27"
     }
   ],
   "last_full_week": {
-    "tickets": 141,
+    "tickets": 95,
     "problem": {
-      "avg_first_response_hrs": 0.2,
+      "avg_first_response_hrs": 0.5,
       "n": 2
     },
     "request": {
-      "avg_first_response_hrs": 2.2,
-      "n": 17
+      "avg_first_response_hrs": 0.3,
+      "n": 6
     },
     "followup_1day": {
-      "hit": 33,
-      "n": 40,
-      "pct": 82.5
+      "hit": 11,
+      "n": 43,
+      "pct": 25.6
     },
     "resolution_by_agent": {
-      "javier": {
-        "on_time": 5,
-        "n": 5,
-        "pct_on_time": 100.0,
-        "avg_resolution_hrs": 4.0
-      },
-      "juliane": {
+      "andressa": {
         "on_time": 1,
-        "n": 4,
-        "pct_on_time": 25.0,
-        "avg_resolution_hrs": 26.5
-      },
-      "christina": {
-        "on_time": 1,
-        "n": 2,
-        "pct_on_time": 50.0,
-        "avg_resolution_hrs": 17.6
-      },
-      "jennifer": {
-        "on_time": 0,
         "n": 1,
-        "pct_on_time": 0.0,
-        "avg_resolution_hrs": 24.0
+        "pct_on_time": 100.0,
+        "avg_resolution_hrs": 0.2
       }
     },
-    "week": "12/14",
-    "range": "12/14\u201312/20"
+    "week": "12/21",
+    "range": "12/21\u201312/27"
   },
   "debug": {
     "bot_senders": 20,
-    "bot_tickets_in_window": 9482,
-    "customers_real_in_window": 321,
-    "recent_scanned": 10459,
-    "recent_real": 708,
+    "bot_tickets_in_window": 9154,
+    "customers_real_in_window": 340,
+    "recent_scanned": 10133,
+    "recent_real": 699,
     "recent_by_inbox": {
-      "18742": 52,
-      "18839": 152,
-      "699": 10255
+      "18742": 47,
+      "18839": 154,
+      "699": 9932
     },
     "recent_by_status": {
-      "active": 181,
-      "closed": 10069,
-      "knowhost-notifications": 31,
-      "on-hold": 4,
-      "spam": 9,
+      "active": 889,
+      "close-followup": 26,
+      "closed": 9036,
+      "knowhost-notifications": 15,
+      "on-hold": 5,
+      "solved": 4,
+      "spam": 12,
       "technical-report": 15,
-      "waiting": 21,
-      "wordfence": 26,
-      "wp-remote-notifications": 103
+      "waiting": 4,
+      "wordfence": 59,
+      "wp-remote-notifications": 68
     },
     "real_by_type": {
-      "billing/purchase": 12,
-      "call/message": 11,
-      "marketing/seo": 137,
-      "problem": 23,
-      "project": 23,
-      "question": 9,
-      "request": 493
+      "billing/purchase": 15,
+      "call/message": 10,
+      "marketing/seo": 140,
+      "problem": 22,
+      "project": 22,
+      "question": 7,
+      "request": 483
     }
   },
   "snapshots": [
@@ -525,6 +485,14 @@
       "waiting": 22,
       "waiting_stale": 5,
       "on_hold": 12
+    },
+    {
+      "date": "2026-12-28",
+      "aging": 14,
+      "open": 69,
+      "waiting": 4,
+      "waiting_stale": 2,
+      "on_hold": 13
     }
   ]
 }
